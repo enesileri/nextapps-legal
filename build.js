@@ -16,7 +16,7 @@ const APPS = [
   { dir: 'kombinle', slug: 'kombinle', name: 'Kombinle' },
   { dir: 'koro', slug: 'koro', name: 'Koro' },
   { dir: 'lisan', slug: 'lisan', name: 'Lisan' },
-  { dir: 'yaninda', slug: 'yaninda', name: 'Yanında' },
+  { dir: 'yanindayim', slug: 'yanindayim', name: 'Yanındayım', aliases: ['yaninda'] },
   { dir: 'kumbara', slug: 'kumbara', name: 'Kumbara' },
   { dir: 'piyasa', slug: 'piyasa', name: 'Piyasa' },
   { dir: 'pikap', slug: 'pikap', name: 'Pikap' },
@@ -89,6 +89,12 @@ for (const app of APPS) {
     const body = marked.parse(md);
     const crumb = `<a class="mk" href="../${p.sub ? '../' : ''}"><img src="https://enesileri.github.io/assets/mark.svg" alt="" width="24" height="24">Next<b>Apps</b></a> › <a href="${p.sub ? '../' : './'}">${app.name}</a>`;
     fs.writeFileSync(path.join(dest, 'index.html'), page(`${app.name} — ${p.title}`, body, crumb));
+    for (const old of app.aliases || []) {
+      const od = path.join(OUT, old, p.sub);
+      fs.mkdirSync(od, { recursive: true });
+      const to = `https://enesileri.github.io/nextapps-legal/${app.slug}/${p.sub ? p.sub + '/' : ''}`;
+      fs.writeFileSync(path.join(od, 'index.html'), `<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=${to}"><link rel="canonical" href="${to}"><title>${app.name}</title></head><body><a href="${to}">${app.name} — ${p.title}</a></body></html>`);
+    }
     links.push(`<a href="${app.slug}/${p.sub ? p.sub + '/' : ''}">${p.title}</a>`);
   }
   if (links.length) index.push(`<section><h2>${app.name}</h2><p>${links.join(' · ')}</p></section>`);
