@@ -29,6 +29,7 @@ const APPS = [
   { dir: 'dolu-dolu', slug: 'doludolu', name: 'Dolu Dolu' },
   { dir: 'tas-avi', slug: 'tasavi', name: 'Taş Avı' },
   { dir: 'apartimiz', slug: 'apartimiz', name: 'Apartımız' },
+  { dir: 'damla-zinciri', slug: 'damlazinciri', name: 'Damla Zinciri' },
 ];
 
 // store file -> sub path under /<slug>/
