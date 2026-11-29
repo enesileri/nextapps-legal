@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B0816"><title>Apartımız — Gizlilik Politikası</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+:root{--bg:#0B0816;--card:rgba(255,255,255,.04);--fg:#ECE8F7;--muted:#B4ABD0;--link:#C4B5FD;--line:rgba(255,255,255,.12);--acc1:#8B5CF6;--acc2:#EC4899}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:-20vh -20vw auto -20vw;height:70vh;pointer-events:none;z-index:-1;
+ background:radial-gradient(40% 60% at 15% 10%,rgba(139,92,246,.35),transparent 70%),radial-gradient(35% 50% at 90% 15%,rgba(236,72,153,.22),transparent 70%)}
+main{max-width:780px;margin:0 auto;padding:40px 16px 72px}
+a{color:var(--link);text-underline-offset:3px}a:hover{color:#fff}
+h1,h2,h3{font-family:Unbounded,Manrope,system-ui,sans-serif;letter-spacing:-.3px;color:#fff}
+h1{font-size:clamp(1.6rem,4.5vw,2.2rem);line-height:1.2;margin:.2em 0 .8em}
+h2{font-size:1.25rem;margin-top:2.2rem;border-top:1px solid var(--line);padding-top:1.2rem}
+h3{font-size:1.02rem;margin-top:1.6rem}
+strong{color:#fff}
+blockquote{margin:1.2em 0;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--muted)}
+table{border-collapse:collapse;width:100%;display:block;overflow-x:auto;border-radius:12px}td,th{border:1px solid var(--line);padding:8px 10px;text-align:left}th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+nav{font-size:.9rem;color:var(--muted);margin-bottom:28px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+nav .mk{display:inline-flex;align-items:center;gap:8px;font-family:Unbounded,sans-serif;font-weight:700;color:#fff;text-decoration:none}
+nav .mk img{width:24px;height:24px;border-radius:7px;display:inline-block} nav .mk b{color:#8b85f7;font-weight:800}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.idx h2{border:0;margin-top:1.4rem;padding:0}.idx p{margin:.3rem 0 0}
+.idx section{padding:16px 18px;border:1px solid var(--line);border-radius:18px;background:var(--card);margin-top:12px}</style></head>
+<body><main><nav><a class="mk" href="../"><img src="https://enesileri.github.io/assets/mark.svg" alt="" width="24" height="24">Next<b>Apps</b></a> › <a href="./">Apartımız</a></nav><h1>Apartımız — Gizlilik Politikası</h1>
+<p>Son güncelleme: 29 Kasım 2026 · Geliştirici: NextApps · İletişim: <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a></p>
+<p>Apartımız, apartman ve site sakinlerinin aidat, gider, duyuru ve arıza taleplerini birlikte takip ettiği bir bina yönetimi uygulamasıdır.</p>
+<h2>1. Roller</h2>
+<ul>
+<li><strong>Veri sorumlusu bina yönetimidir.</strong> Binayı oluşturan yönetici, binaya ait kayıtları (aidat, gider, duyuru, talep) yönetir.</li>
+<li><strong>NextApps veri işleyen konumundadır:</strong> verileri yalnızca uygulamanın çalışması için Google Firebase altyapısında saklar. Verileri satmayız.</li>
+</ul>
+<h2>2. İşlenen veriler</h2>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Amaç</th>
+<th>Kim görür</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>E-posta ve şifre (Firebase Authentication)</td>
+<td>Hesap ve giriş</td>
+<td>Yalnız siz</td>
+</tr>
+<tr>
+<td>Ad, daire, malik/kiracı bilgisi</td>
+<td>Üyelik ve onay</td>
+<td>Bina yöneticileri ve denetçileri; ad ve daire üyelere görünebilir</td>
+</tr>
+<tr>
+<td>Aidat, tahsilat, gider ve gelir kayıtları</td>
+<td>Bina muhasebesi</td>
+<td>Gider/gelir defteri tüm aktif üyelere açıktır. Daire bazlı aidat/tahsilatı yönetici, denetçi ve ilgili daire görür; yönetici &quot;bakiyeleri göster&quot; ayarını açarsa tüm üyeler görür</td>
+</tr>
+<tr>
+<td>Duyurular, talepler, içerik bildirimleri</td>
+<td>Bina iletişimi</td>
+<td>Binanın aktif üyeleri (bildirimleri yalnız yöneticiler)</td>
+</tr>
+<tr>
+<td>Fotoğraflar (fatura/arıza; özellik açıldığında)</td>
+<td>Kayıtlara kanıt</td>
+<td>Binanın aktif üyeleri</td>
+</tr>
+<tr>
+<td>Kamera (yalnız QR davet kodu okutulurken)</td>
+<td>Kodu okumak</td>
+<td>Görüntü cihazdan çıkmaz</td>
+</tr>
+<tr>
+<td>Reklam kimliği, yaklaşık konum (IP), uygulama etkinliği (Google AdMob)</td>
+<td>Reklam, sahtekârlık önleme</td>
+<td>Google</td>
+</tr>
+<tr>
+<td>Anonim kullanım olayları (Firebase Analytics), çökme kayıtları (Crashlytics)</td>
+<td>Hata ayıklama, iyileştirme</td>
+<td>NextApps</td>
+</tr>
+<tr>
+<td>Satın alma kaydı (Google Play)</td>
+<td>&quot;Reklamları kaldır&quot;</td>
+<td>Google Play</td>
+</tr>
+</tbody></table>
+<p>Kart ya da banka bilgisi <strong>toplanmaz</strong>. Apartımız ödeme almaz; yalnızca yöneticinin girdiği tahsilat kaydını tutar.</p>
+<h2>3. Saklama ve silme</h2>
+<ul>
+<li>Veriler Google Cloud Firestore&#39;da (europe-west1) saklanır, aktarım TLS ile şifrelidir.</li>
+<li>Hesabınızı <strong>Ayarlar → Hesabı sil</strong> ile silebilirsiniz. Ayrıntılar: <a href="https://enesileri.github.io/nextapps-legal/apartimiz/hesap-silme/">https://enesileri.github.io/nextapps-legal/apartimiz/hesap-silme/</a></li>
+<li>Ayrılan üyenin binadaki mali kayıtları muhasebe bütünlüğü için binada kalır; bu kayıtlarda ad tutulmaz, yalnız daire görünür.</li>
+<li>Bina sahibi hesabını silerse bina ve tüm verisi herkes için silinir.</li>
+</ul>
+<h2>4. Reklamlar ve onay</h2>
+<p>Ücretsiz sürümde Google AdMob banner reklamları gösterilir (Yönetim ekranında reklam yoktur). AEA ve Birleşik Krallık&#39;ta Google onay formu (UMP) gösterilir; tercihler <strong>Ayarlar → Reklam gizlilik tercihleri</strong> ile değişir. &quot;Reklamları kaldır&quot; satın alımı reklamları kapatır.</p>
+<h2>5. Çocuklar</h2>
+<p>Apartımız 18 yaş ve üzeri içindir; bilerek çocuklardan veri toplamaz.</p>
+<h2>6. Haklarınız (KVKK / GDPR)</h2>
+<p>Erişim, düzeltme, silme ve itiraz haklarınız vardır. Bina kayıtları için önce bina yöneticinize, diğer talepler için <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a> adresine yazın; en geç 30 gün içinde yanıtlarız.</p>
+<hr>
+<h1>Apartımız — Privacy Policy (English)</h1>
+<p>Last updated: 29 November 2026 · Developer: NextApps · Contact: <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a></p>
+<ul>
+<li><strong>Roles:</strong> the building management is the data controller for building records; NextApps is the data processor and stores data on Google Firebase only to run the app. We do not sell data.</li>
+<li><strong>Data:</strong> email/password (Firebase Auth); name, flat, owner/tenant; dues, payments, expenses, income; announcements, requests, reports; photos (when enabled); camera only while scanning an invite QR (not stored); advertising ID, approximate location and app activity (Google AdMob); anonymous analytics and crash logs (Firebase); Google Play purchase record.</li>
+<li><strong>Visibility:</strong> the expense/income ledger is visible to all active members. Per-flat dues/payments are visible to managers, auditors and that flat, or to all members if the manager enables &quot;show balances&quot;.</li>
+<li><strong>No payments:</strong> the app never processes payments or collects card/bank details.</li>
+<li><strong>Storage &amp; deletion:</strong> Cloud Firestore (europe-west1), encrypted in transit. Delete your account in Settings → Delete account; details: <a href="https://enesileri.github.io/nextapps-legal/apartimiz/hesap-silme/">https://enesileri.github.io/nextapps-legal/apartimiz/hesap-silme/</a></li>
+<li><strong>Ads:</strong> AdMob banners (none in the manage tab); UMP consent in EEA/UK.</li>
+<li><strong>Children:</strong> 18+ only.</li>
+<li><strong>Rights (GDPR/KVKK):</strong> write to <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a>; reply within 30 days.</li>
+</ul>
+<footer>NextApps · <a href="https://enesileri.github.io/">enesileri.github.io</a> · support.nextapps@gmail.com</footer></main></body></html>
