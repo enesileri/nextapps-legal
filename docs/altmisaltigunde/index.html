@@ -23,7 +23,7 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:v
 .idx h2{border:0;margin-top:1.4rem;padding:0}.idx p{margin:.3rem 0 0}
 .idx section{padding:16px 18px;border:1px solid var(--line);border-radius:18px;background:var(--card);margin-top:12px}</style></head>
 <body><main><nav><a class="mk" href="../"><img src="https://enesileri.github.io/assets/mark.svg" alt="" width="24" height="24">Next<b>Apps</b></a> › <a href="./">66 Günde</a></nav><h1>Gizlilik Politikası — 66 Günde</h1>
-<p>Son güncelleme: 30 Kasım 2026</p>
+<p>Son güncelleme: 2 Aralık 2026</p>
 <p>Bu politika, NextApps tarafından yayımlanan <strong>66 Günde</strong> (<code>com.nextapps.altmisaltigunde</code>) mobil
 uygulamasının verilerinizi nasıl işlediğini açıklar.</p>
 <h2>1. Cihazınızda saklanan veriler</h2>
@@ -32,6 +32,8 @@ hatırlatma saatiniz, koç tercihiniz, ders sonuçlarınız, seriniz ve tekrar k
 cihazınızda</strong> saklanır. Bu veriler bize ya da üçüncü kişilere gönderilmez. Hesap oluşturmanız gerekmez.</p>
 <p>Bu verileri istediğiniz zaman <strong>Ayarlar → Verileri sıfırla</strong> ile silebilirsiniz. Uygulamayı
 kaldırmak da tüm verileri siler.</p>
+<h3>1a. Arkadaşlar (isteğe bağlı)</h3>
+<p>&quot;Arkadaşları aç&quot; seçeneğini etkinleştirirseniz cihazınız için <strong>anonim bir Firebase kimliği</strong> oluşturulur (isterseniz Google hesabınızla bağlayabilirsiniz) ve Google Cloud Firestore&#39;da yalnızca görünen adınız (en fazla 30 karakter), avatar emojiniz, seviyeniz, seriniz, tamamlanan gün sayınız, hedef emojiniz, 6 haneli arkadaş kodunuz ve karşılıklı eklediğiniz arkadaş kimlik listesi saklanır. Hedef metniniz, notlarınız ve akşam yansıtmalarınız buluta gönderilmez. <strong>Arkadaşlar → Kapat ve bulut verisini sil</strong> ile bulut kaydınızı istediğiniz an silebilirsiniz.</p>
 <h2>2. Bildirimler</h2>
 <p>İzin verirseniz, seçtiğiniz saatte günlük hatırlatma bildirimi cihazınızda yerel olarak planlanır.
 Bunun için hiçbir veri sunucuya gönderilmez. Hatırlatıcıyı Ayarlar&#39;dan kapatabilirsiniz.</p>
@@ -53,7 +55,7 @@ reklam kimliğinizi sıfırlayabilir veya silebilirsiniz.</p>
 <h2>6. İletişim</h2>
 <p>Sorularınız için: <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a></p>
 <!-- veri-ozeti -->
-<h3>Veri işleme özeti (28 Kasım 2026)</h3>
+<h3>Veri işleme özeti (2 Aralık 2026)</h3>
 <p>Bu bölüm, Uygulamanın güncel sürümünde gerçekte kullanılan hizmetleri özetler:</p>
 <ul>
 <li><strong>Firebase Analytics:</strong> Hangi ekranların ve özelliklerin kullanıldığını anlamak için anonim kullanım istatistikleri (ekran adları, temel olaylar, uygulama örneği kimliği, cihaz/işletim sistemi bilgisi) Google Firebase&#39;e gönderilir. Adınız, e-postanız veya Uygulamaya girdiğiniz içerik gönderilmez.</li>
@@ -61,13 +63,13 @@ reklam kimliğinizi sıfırlayabilir veya silebilirsiniz.</p>
 <li><strong>Google AdMob ve UMP onayı:</strong> Reklamlar Google AdMob ile gösterilir; AEA, Birleşik Krallık ve İsviçre&#39;de reklamdan önce Google Kullanıcı Mesajlaşma Platformu (UMP) ile onayınız istenir ve tercihinizi Uygulama içindeki reklam gizlilik seçeneklerinden değiştirebilirsiniz.</li>
 <li><strong>Uygulama içi satın alma (Google Play Faturalandırma):</strong> &quot;Reklamları kaldır&quot; satın alımı Google Play üzerinden yapılır. Ödeme bilgilerinizi biz görmeyiz; Uygulama yalnızca satın alımın geçerli olup olmadığını Google Play&#39;den öğrenir ve bu durumu cihazda saklar.</li>
 <li><strong>Yerel bildirimler / hatırlatmalar:</strong> Hatırlatmalar cihazda zamanlanır (Android 13+ için POST_NOTIFICATIONS izni istenir). Bildirim içeriği hiçbir sunucuya gönderilmez; izni Android ayarlarından istediğiniz zaman kapatabilirsiniz.</li>
-<li><strong>Yedek dışa aktarma:</strong> Yedek, yalnızca siz istediğinizde cihazınızda (panoya kopyalama veya paylaşım/dosya) oluşturulur; hiçbir sunucuya, bize de gönderilmez.</li>
+<li><strong>Yedek ve CSV dışa aktarma:</strong> JSON yedeği ve CSV ilerleme dökümü, yalnızca siz istediğinizde cihazınızda (panoya kopyalama veya yerel dosya paylaşımı) oluşturulur; hiçbir sunucuya, bize de gönderilmez. Ana ekran widget&#39;ı yalnızca cihazınızdaki yerel ilerleme özetini okur.</li>
 <li><strong>Mikrofon ve geri bildirim:</strong> Geri bildirim sayfasındaki mikrofon düğmesine dokunduğunuzda konuşmanız cihazda / sistemin konuşma tanıma servisinde yazıya çevrilir; Uygulama ses kaydı saklamaz veya göndermez. Mikrofon izni yalnız bu düğmeye ilk dokunuşta istenir. Geri bildirimi kendi e-posta uygulamanızdan gönderirsiniz; e-postaya uygulama sürümü, Android sürümü, cihaz modeli, dil ve sizin eklediğiniz ekran görüntüleri dahil edilir.</li>
 <li><strong>İletişim:</strong> <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a><!-- /veri-ozeti --></li>
 </ul>
 <hr>
 <h1>Privacy Policy — 66 Günde</h1>
-<p>Last updated: 30 November 2026</p>
+<p>Last updated: 2 December 2026</p>
 <p>This policy explains how the <strong>66 Günde</strong> (<code>com.nextapps.altmisaltigunde</code>) mobile app published by
 NextApps handles your data.</p>
 <h2>1. Data stored on your device</h2>
@@ -76,6 +78,8 @@ streak and review cards are stored <strong>only on your device</strong>. They ar
 parties. No account is required.</p>
 <p>You can delete this data at any time via <strong>Settings → Reset data</strong> (Ayarlar → Verileri sıfırla).
 Uninstalling the app also removes all data.</p>
+<h3>1a. Friends (optional)</h3>
+<p>If you enable &quot;Turn on Friends&quot;, an <strong>anonymous Firebase account</strong> is created for your device (which you can optionally link with Google) and Google Cloud Firestore stores only your display name (up to 30 characters), avatar emoji, level, streak, completed days, goal emoji, 6-character friend code, and mutual friend IDs. Your goal text, notes, and evening reflections are never uploaded. You can delete your cloud data at any time via <strong>Friends → Turn off and delete cloud data</strong>.</p>
 <h2>2. Notifications</h2>
 <p>If you allow it, a daily reminder is scheduled locally on your device at the time you choose. No data
 is sent to any server for this. You can turn the reminder off in Settings.</p>
@@ -95,7 +99,7 @@ where required). You can reset or delete your advertising ID in your device sett
 <h2>6. Contact</h2>
 <p>Questions: <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a></p>
 <!-- veri-ozeti -->
-<h3>Data processing summary (November 28, 2026)</h3>
+<h3>Data processing summary (December 2, 2026)</h3>
 <p>This section summarises the services actually used by the current version of the App:</p>
 <ul>
 <li><strong>Firebase Analytics:</strong> Anonymous usage statistics (screen names, basic events, app instance ID, device/OS info) are sent to Google Firebase to understand which screens and features are used. Your name, e-mail or the content you enter is not sent.</li>
@@ -103,8 +107,12 @@ where required). You can reset or delete your advertising ID in your device sett
 <li><strong>Google AdMob and UMP consent:</strong> Ads are served by Google AdMob; in the EEA, UK and Switzerland your consent is requested via Google&#39;s User Messaging Platform (UMP) before ads, and you can change it from the ad privacy options in the App.</li>
 <li><strong>In-app purchase (Google Play Billing):</strong> The &quot;Remove ads&quot; purchase is processed by Google Play. We never see your payment details; the App only receives from Google Play whether the purchase is valid and stores that status on the device.</li>
 <li><strong>Local notifications / reminders:</strong> Reminders are scheduled on the device (POST_NOTIFICATIONS permission on Android 13+). Notification content is never sent to a server; you can turn the permission off in Android settings at any time.</li>
-<li><strong>Backup export:</strong> A backup is created only when you request it, on your device (copied to the clipboard or shared/saved as a file); it is never sent to any server, including ours.</li>
+<li><strong>Backup and CSV export:</strong> JSON backups and CSV progress exports are created only when you request them, on your device (copied to the clipboard or shared/saved as a local file); they are never sent to any server, including ours. The Android home screen widget only reads your local summary stored on the device.</li>
 <li><strong>Microphone and feedback:</strong> When you tap the microphone button on the feedback page, your speech is converted to text on the device / by the system speech recognition service; the App does not store or send audio. Microphone permission is requested only on the first tap of that button. You send feedback from your own email app; the email includes the app version, Android version, device model, language and any screenshots you attach.</li>
 <li><strong>Contact:</strong> <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a><!-- /veri-ozeti --></li>
 </ul>
+<h2>Bildirimler</h2>
+<p>Hatırlatmalar cihazda yerel olarak planlanır. Duyuru bildirimleri için Firebase Cloud Messaging bir cihaz jetonu kullanır; bu jeton kimliğinizle ilişkilendirilmez. Bildirimleri Profil &gt; Bildirimler bölümünden veya telefon ayarlarından kapatabilirsiniz.</p>
+<h2>Notifications</h2>
+<p>Reminders are scheduled locally on your device. For announcement notifications, Firebase Cloud Messaging uses a device token; this token is not linked to your identity. You can turn notifications off under Profile &gt; Notifications or in your phone settings.</p>
 <footer>NextApps · <a href="https://enesileri.github.io/">enesileri.github.io</a> · support.nextapps@gmail.com</footer></main></body></html>

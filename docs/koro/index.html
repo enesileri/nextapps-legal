@@ -26,11 +26,11 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:v
 <p>Yayın adresi: <a href="https://enesileri.github.io/nextapps-legal/koro/">https://enesileri.github.io/nextapps-legal/koro/</a>
 (HTML sürümü: <code>store/legal-site/koro/index.html</code> — <code>nextapps-legal</code> deposunun <code>koro/</code> klasörüne kopyalayın,
 <code>blocklist.json</code> da aynı klasöre.)</p>
-<p>Son güncelleme / Last updated: 30 Kasım 2026 / November 30, 2026</p>
+<p>Son güncelleme / Last updated: 2 Aralık 2026 / December 2, 2026</p>
 <hr>
 <h2>Türkçe</h2>
 <p><strong>Geliştirici:</strong> NextApps (Enes İleri) — İletişim: <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a></p>
-<p>Koro&#39;yu (&quot;Uygulama&quot;) kullanmak için hesap açmanız gerekmez. Bizim bir sunucumuz yoktur; verileriniz bize gönderilmez.</p>
+<p>Koro&#39;yu (&quot;Uygulama&quot;) kullanmak için hesap açmanız gerekmez. &quot;Çevremdeki konserler&quot; özelliğini kullanırsanız Firebase (Google) üzerinde anonim bir hesap açılır; isteğe bağlı olarak Google ile giriş yapabilirsiniz.</p>
 <h3>Cihazınızda kalan veriler</h3>
 <p>Profilinize yazdığınız ad ve şehir, takip ettiğiniz sanatçılar, eklediğiniz konserler ve setleriniz, prova skorlarınız
 ve çevrimdışı kullanım için indirilen şarkı sözleri yalnızca cihazınızda saklanır.</p>
@@ -60,7 +60,7 @@ kalıcı olarak silinir. Uygulamayı kaldırmak da tüm verileri siler.</p>
 <p>Kişisel verileriniz bizim tarafımızdan sunucuda işlenmez. Reklam ortağının işlediği veriler için Google&#39;ın politikası
 geçerlidir. Sorularınız için: <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a></p>
 <!-- veri-ozeti -->
-<h3>Veri işleme özeti (28 Kasım 2026)</h3>
+<h3>Veri işleme özeti (2 Aralık 2026)</h3>
 <p>Bu bölüm, Uygulamanın güncel sürümünde gerçekte kullanılan hizmetleri özetler:</p>
 <ul>
 <li><strong>Firebase Analytics:</strong> Hangi ekranların ve özelliklerin kullanıldığını anlamak için anonim kullanım istatistikleri (ekran adları, temel olaylar, uygulama örneği kimliği, cihaz/işletim sistemi bilgisi) Google Firebase&#39;e gönderilir. Adınız, e-postanız veya Uygulamaya girdiğiniz içerik gönderilmez.</li>
@@ -75,7 +75,7 @@ geçerlidir. Sorularınız için: <a href="mailto:support.nextapps@gmail.com">su
 <hr>
 <h2>English</h2>
 <p><strong>Developer:</strong> NextApps (Enes İleri) — Contact: <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a></p>
-<p>Koro (&quot;the App&quot;) requires no account. We operate no server and receive none of your data.</p>
+<p>Koro (&quot;the App&quot;) requires no account for core features. If you use &quot;Concerts near me&quot;, an anonymous Firebase account is created (with optional Google sign-in).</p>
 <h3>Data kept on your device</h3>
 <p>Your name and city, followed artists, concerts and setlists, rehearsal scores and lyrics downloaded for offline use
 are stored only on your device.</p>
@@ -105,7 +105,7 @@ to <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a>; v
 <strong>EN:</strong> Koro uses Firebase Crashlytics (crash reports) to fix bugs and Firebase Analytics (screen names and a few basic events) to understand which screens are used. Your name, e-mail or content you create is not sent. Ads are served by Google AdMob; after buying &#39;Remove ads&#39; no ads are shown.</p>
 <p><strong>Satın alma / Purchases:</strong> &quot;Reklamları kaldır&quot; tek seferlik satın alması Google Play üzerinden yapılır; ödeme bilgilerinizi biz görmeyiz. / The one-time &quot;Remove ads&quot; purchase is handled by Google Play; we never see your payment details.</p>
 <!-- veri-ozeti -->
-<h3>Data processing summary (November 28, 2026)</h3>
+<h3>Data processing summary (December 2, 2026)</h3>
 <p>This section summarises the services actually used by the current version of the App:</p>
 <ul>
 <li><strong>Firebase Analytics:</strong> Anonymous usage statistics (screen names, basic events, app instance ID, device/OS info) are sent to Google Firebase to understand which screens and features are used. Your name, e-mail or the content you enter is not sent.</li>
@@ -117,4 +117,24 @@ to <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a>; v
 <li><strong>Microphone and feedback:</strong> When you tap the microphone button on the feedback page, your speech is converted to text on the device / by the system speech recognition service; the App does not store or send audio. Microphone permission is requested only on the first tap of that button. You send feedback from your own email app; the email includes the app version, Android version, device model, language and any screenshots you attach.</li>
 <li><strong>Contact:</strong> <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a><!-- /veri-ozeti --></li>
 </ul>
+<h2>Çevremdeki konserler (1.3.0)</h2>
+<ul>
+<li><strong>Hesap:</strong> Firebase Authentication ile anonim hesap; isteğe bağlı Google ile giriş (ad, e-posta, profil fotoğrafı Google&#39;dan alınır).</li>
+<li><strong>Paylaşılan içerik:</strong> Eklediğiniz konserler (sanatçı, mekân, şehir, tarih, bilet bağlantısı), &quot;Gidiyorum / Gitmiyorum&quot; seçiminiz,
+görünen adınız/avatarınız ve takip listeniz Cloud Firestore&#39;da saklanır; görünen adınız ve katılımınız diğer kullanıcılara görünür.</li>
+<li><strong>Konum (isteğe bağlı):</strong> Yaklaşık konum yalnızca cihazınızda en yakın şehri bulmak için kullanılır; koordinatlar gönderilmez.</li>
+<li><strong>Moderasyon:</strong> Uygunsuz kayıtları raporlayabilirsiniz; raporlar yalnız moderasyon için kullanılır.</li>
+<li><strong>Silme:</strong> Hesabınızın ve içeriklerinizin silinmesi için <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a> adresine yazın.</li>
+</ul>
+<h2>Concerts near me (1.3.0)</h2>
+<ul>
+<li><strong>Account:</strong> Anonymous account via Firebase Authentication; optional Google sign-in (name, email and profile photo URL from Google).</li>
+<li><strong>Shared content:</strong> Concerts you add (artist, venue, city, date, ticket link), your &quot;Going / Not going&quot; status, display name/avatar, and follow list are stored in Cloud Firestore; your display name and attendance are visible to other users.</li>
+<li><strong>Location (optional):</strong> Approximate location is used only on your device to find the nearest city; coordinates are not uploaded.</li>
+<li><strong>Moderation:</strong> You can report inappropriate entries; reports are used solely for moderation.</li>
+<li><strong>Deletion:</strong> Email <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a> to delete your account and content.</li>
+</ul>
+<h2>Bildirimler / Notifications</h2>
+<p>TR: Hatırlatmalar cihazda zamanlanır (en sık kullandığınız saat yalnız cihazda hesaplanır). Duyuru bildirimleri için Firebase Cloud Messaging (Google) bir cihaz jetonu oluşturur; jeton yalnız bildirim göndermek için kullanılır. Bildirimleri Ayarlar&#39;dan ya da sistem ayarlarından kapatabilirsiniz.</p>
+<p>EN: Reminders are scheduled on your device (your usual usage time is computed only on the device). For announcements, Firebase Cloud Messaging (Google) creates a device token used only to deliver notifications. You can turn notifications off in Settings or in system settings.</p>
 <footer>NextApps · <a href="https://enesileri.github.io/">enesileri.github.io</a> · support.nextapps@gmail.com</footer></main></body></html>
