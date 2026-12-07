@@ -31,6 +31,9 @@ const APPS = [
   { dir: 'apartimiz', slug: 'apartimiz', name: 'Apartımız' },
   { dir: 'damla-zinciri', slug: 'damlazinciri', name: 'Damla Zinciri' },
   { dir: 'next-academy', slug: 'nextacademy', name: 'Next Academy' },
+  // Mağaza dosyaları henüz uygulama klasöründe yok: kaynak bu repoda (src/).
+  { dir: 'pastane-defteri', slug: 'pastanedefteri', name: 'Pastane Defteri', src: 'src' },
+  { dir: 'cv-hazir', slug: 'cvhazir', name: 'CV Hazır', src: 'src' },
 ];
 
 // store file -> sub path under /<slug>/
@@ -160,7 +163,7 @@ const missing = [];
 for (const app of APPS) {
   const links = [];
   for (const p of PAGES) {
-    const src = path.join(ROOT, app.dir, 'store', p.file);
+    const src = app.src ? path.join(__dirname, app.src, app.dir, p.file) : path.join(ROOT, app.dir, 'store', p.file);
     if (!fs.existsSync(src)) { if (p.sub === '') missing.push(app.dir); continue; }
     const dest = path.join(OUT, app.slug, p.sub);
     fs.mkdirSync(dest, { recursive: true });
