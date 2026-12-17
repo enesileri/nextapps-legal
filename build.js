@@ -33,6 +33,7 @@ const APPS = [
   { dir: 'apartimiz', slug: 'apartimiz', name: 'Apartımız' },
   { dir: 'damla-zinciri', slug: 'damlazinciri', name: 'Damla Zinciri' },
   { dir: 'next-academy', slug: 'nextacademy', name: 'Next Academy' },
+  { dir: 'minik-adimlar', slug: 'minikadimlar', name: 'Minik Adımlar' },
   // Mağaza dosyaları henüz uygulama klasöründe yok: kaynak bu repoda (src/).
   { dir: 'pastane-defteri', slug: 'pastanedefteri', name: 'Pastane Defteri', src: 'src' },
   { dir: 'cv-hazir', slug: 'cvhazir', name: 'CV Hazır', src: 'src' },
