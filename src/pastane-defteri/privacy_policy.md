@@ -8,7 +8,6 @@ Pastane Defteri ("Uygulama"), pasta ve ev pastacıları için maliyet, tarif ve 
 
 ### 1. Topladığımız veriler
 - **Cihazınızda saklanan veriler:** Tarifler, malzeme fiyatları, maliyet hesapları, müşteri adları, siparişler ve notlar yalnızca **cihazınızdaki** yerel veritabanında tutulur. Hesap gerekmez; bu veriler sunucularımıza gönderilmez.
-- **İleride eklenecek özellikler ("Pastacı Pazarı", yakında):** Pazar özelliğini açarsanız profil bilgileriniz (görünen ad, şehir/ilçe, paylaştığınız ürün ve fotoğraflar) ve **isteğe bağlı yaklaşık konum** Firebase (Google Cloud) üzerinde saklanabilir. Konum izni yalnızca bu özellik için ve sizin onayınızla istenir; kesin konum paylaşılmaz. Bu özellik yayınlandığında bu politika güncellenir.
 - **Reklamlar ve analiz:** Uygulama ücretsiz olup Google AdMob reklamları gösterebilir; bu kapsamda reklam kimliği ve cihaz bilgisi Google tarafından işlenebilir. Çökme ve kullanım istatistikleri anonim olarak toplanabilir.
 
 ### 2. Verilerin kullanımı
@@ -29,7 +28,6 @@ Pastane Defteri (the "App") is a cost, recipe and order ledger for cake makers a
 
 ### 1. Data we handle
 - **Stored on your device:** Recipes, ingredient prices, cost calculations, customer names, orders and notes are kept only in the **local database on your device**. No account is required and this data is not sent to our servers.
-- **Upcoming features ("Baker Marketplace", coming soon):** If you turn on the marketplace, your profile (display name, city/district, listings and photos you share) and an **optional approximate location** may be stored on Firebase (Google Cloud). Location permission is requested only for this feature and with your consent; precise location is not shared. This policy will be updated when the feature ships.
 - **Ads and analytics:** The App is free and may show Google AdMob ads; Google may process the advertising ID and device information for this purpose. Crash and usage statistics may be collected anonymously.
 
 ### 2. Use of data
