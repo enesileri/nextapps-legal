@@ -11,7 +11,7 @@ const OUT = path.join(__dirname, 'docs');
 const APPS = [
   { dir: 'altmis-alti-gunde', slug: 'altmisaltigunde', name: '66 Günde' },
   { dir: 'hudhud', slug: 'hudhud', name: 'Hüdhüd' },
-  { dir: 'pill-time', slug: 'pilltime', name: 'İlaç Saati (Pill Time)' },
+  { dir: 'ilac-saati', slug: 'ilacsaati', name: 'İlaç Saati (Pill Time)' },
   { dir: 'kasada-sok-olma', slug: 'kasadasokolma', name: 'Kasada Şok Olma' },
   { dir: 'kelime-avi', slug: 'kelimeavi', name: 'Kelime Avı' },
   { dir: 'kombinle', slug: 'kombinle', name: 'Kombinle' },
