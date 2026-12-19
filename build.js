@@ -23,7 +23,7 @@ const APPS = [
   { dir: 'pikap', slug: 'pikap', name: 'Pikap' },
   { dir: 'bilye-rayi', slug: 'bilyerayi', name: 'Bilye Rayı' },
   { dir: 'mulakat-provasi', slug: 'mulakatprovasi', name: 'Mülakat Provası' },
-  { dir: 'cita', slug: 'calisthenicspath', name: 'Calisthenics Path' },
+  { dir: 'cita', slug: 'cita', name: 'Çıta / Raise the Bar', aliases: ['calisthenicspath'] },
   { dir: 'zihin', slug: 'zihin', name: 'Zihin' },
   { dir: 'karekod', slug: 'karekod', name: 'Karekod' },
   { dir: 'netlik', slug: 'netlik', name: 'Netlik' },
