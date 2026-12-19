@@ -23,7 +23,7 @@ const APPS = [
   { dir: 'pikap', slug: 'pikap', name: 'Pikap' },
   { dir: 'bilye-rayi', slug: 'bilyerayi', name: 'Bilye Rayı' },
   { dir: 'mulakat-provasi', slug: 'mulakatprovasi', name: 'Mülakat Provası' },
-  { dir: 'calisthenics-path', slug: 'calisthenicspath', name: 'Calisthenics Path' },
+  { dir: 'cita', slug: 'calisthenicspath', name: 'Calisthenics Path' },
   { dir: 'zihin', slug: 'zihin', name: 'Zihin' },
   { dir: 'karekod', slug: 'karekod', name: 'Karekod' },
   { dir: 'netlik', slug: 'netlik', name: 'Netlik' },
@@ -33,7 +33,7 @@ const APPS = [
   { dir: 'tas-avi', slug: 'tasavi', name: 'Taş Avı' },
   { dir: 'apartimiz', slug: 'apartimiz', name: 'Apartımız' },
   { dir: 'damla-zinciri', slug: 'damlazinciri', name: 'Damla Zinciri' },
-  { dir: 'next-academy', slug: 'nextacademy', name: 'Next Academy' },
+  { dir: 'next-akademi', slug: 'nextacademy', name: 'Next Academy' },
   { dir: 'minik-adimlar', slug: 'minikadimlar', name: 'Minik Adımlar' },
   // Mağaza dosyaları henüz uygulama klasöründe yok: kaynak bu repoda (src/).
   { dir: 'pastane-defteri', slug: 'pastanedefteri', name: 'Pastane Defteri', src: 'src' },
