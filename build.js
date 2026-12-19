@@ -193,3 +193,8 @@ for (const app of APPS) {
 fs.writeFileSync(path.join(OUT, 'index.html'),
   page('NextApps — Yasal Sayfalar', `<div class="idx"><h1>NextApps yasal sayfaları</h1>${index.join('')}</div>`, '<a class="mk" href="https://enesileri.github.io/"><img src="https://enesileri.github.io/assets/mark.svg" alt="" width="24" height="24">Next<b>Apps</b></a>'));
 console.log('built', index.length, 'apps;', missing.length ? 'missing privacy: ' + missing.join(', ') : 'all privacy pages present');
+
+// App Store Connect'te kayıtlı eski tireli adresler 404 vermesin: aynı sayfanın kopyası
+for (const alias of ['kelime-avi', 'damla-zinciri', 'bilye-rayi', 'tas-avi', 'mutlu-gun', 'kasada-sok-olma', 'dolu-dolu', 'altmis-alti-gunde']) {
+  fs.cpSync(path.join(OUT, alias.replaceAll('-', '')), path.join(OUT, alias), { recursive: true });
+}
