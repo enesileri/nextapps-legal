@@ -24,23 +24,28 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:v
 .idx section{padding:16px 18px;border:1px solid var(--line);border-radius:18px;background:var(--card);margin-top:12px}</style></head>
 <body><main><nav><a class="mk" href="../"><img src="https://enesileri.github.io/assets/mark.svg" alt="" width="24" height="24">Next<b>Apps</b></a> › <a href="./">Hüdhüd</a></nav><h1>Hüdhüd — Gizlilik Politikası / Privacy Policy</h1>
 <p>Yayın adresi: <a href="https://enesileri.github.io/nextapps-legal/hudhud/">https://enesileri.github.io/nextapps-legal/hudhud/</a></p>
-<p>Son güncelleme / Last updated: 2 Aralık 2026 / December 2, 2026</p>
+<p>Son güncelleme / Last updated: 19 Aralık 2026 / December 19, 2026</p>
 <hr>
 <h2>Türkçe</h2>
 <p><strong>Geliştirici:</strong> NextApps (Enes İleri) — İletişim: <a href="mailto:support.nextapps@gmail.com">support.nextapps@gmail.com</a></p>
 <p>Hüdhüd (&quot;Uygulama&quot;); namaz vakitleri, ezan bildirimi, kıble pusulası, imsakiye, zikirmatik, kaza takibi ve
 çocuklar için oyunlaştırılmış Elif-Ba dersleri sunar. Uygulamayı kullanmak için hesap açmanız gerekmez.
-<strong>Çocuk modunda reklam yoktur. Yetişkin modunda Vakitler ve Araçlar sekmelerinin altında Google AdMob reklamı gösterilir (aşağıya bakın). Analiz/izleme aracı yoktur ve bize hiçbir veri gönderilmez.</strong>
-Namaz vakitleri, kıble ve diğer araçlar internetsiz çalışır; internet yalnızca yetişkin modundaki reklamlar için kullanılır.</p>
+<strong>Çocuk modunda reklam yoktur. Yetişkin modunda Vakitler ve Araçlar sekmelerinin altında Google AdMob reklamı gösterilir (aşağıya bakın). Aşağıda açıklandığı gibi Firebase Analytics (anonim kullanım istatistikleri) ve Crashlytics (çökme raporları) kullanılır; kişisel içerik bize gönderilmez.</strong>
+Namaz vakitleri, kıble ve diğer araçlar internetsiz çalışır; internet yetişkin modundaki reklamlar ve yakındaki camiler ile anonim istatistik/çökme raporları için kullanılır.</p>
 <h3>Konum</h3>
 <ul>
 <li>&quot;Konumumu bul (GPS)&quot; düğmesine bastığınızda, yalnızca o anda ve yalnızca <strong>yaklaşık konum</strong> izni
 (ACCESS_COARSE_LOCATION) istenir. Konum izni isteğe bağlıdır; listeden il/ilçe ya da şehir seçerek de
 kullanabilirsiniz.</li>
-<li>Konum yalnızca cihazınızda namaz vakitlerini ve kıble yönünü hesaplamak için kullanılır. Koordinat (4 ondalık
-basamağa yuvarlanmış) cihazınızdaki uygulama ayarlarında saklanır. <strong>Konum hiçbir sunucuya gönderilmez,
-arka planda takip edilmez ve paylaşılmaz.</strong></li>
-<li><strong>Yakın camiler (yalnız yetişkin modu):</strong> Bu düğmeye bastığınızda seçili konumun koordinatı, aramayı yapması
+<li>Namaz vakitleri ve kıble yönü cihazınızda hesaplanır. Koordinat (4 ondalık
+basamağa yuvarlanmış) cihazınızdaki uygulama ayarlarında saklanır. <strong>Konum NextApps sunucularına
+gönderilmez ve arka planda takip edilmez.</strong> Konumun cihazınızdan çıktığı durumlar aşağıda yazılıdır.</li>
+<li><strong>Yakındaki camiler listesi (yalnız yetişkin modu):</strong> Vakitler ve Camiler ekranları açıldığında, seçili konumun
+yaklaşık 200 metrelik bir ızgaraya yuvarlanmış koordinatı OpenStreetMap verisi sunan Overpass API sunucularına
+(overpass-api.de, overpass.kumi.systems) şifreli bağlantıyla gönderilir. Adınız ya da hesabınız eklenmez; sunucu her
+internet isteğinde olduğu gibi IP adresinizi görür ve kendi politikasına göre kayıt tutabilir. NextApps bu bilgiyi
+saklamaz; sonuçlar yalnız cihazınızda önbelleğe alınır.</li>
+<li><strong>Haritada arama (yalnız yetişkin modu):</strong> Harita düğmesine bastığınızda seçili konumun koordinatı, aramayı yapması
 için cihazınızdaki harita uygulamasına (yoksa tarayıcıda Google Haritalar&#39;a) iletilir. Bu yalnız sizin
 dokunuşunuzla olur; o uygulamanın gizlilik politikası geçerlidir. <strong>Paylaş</strong> düğmesi de aylık vakit tablosunu
 yalnız sizin seçtiğiniz uygulamaya metin olarak gönderir.</li>
@@ -89,15 +94,20 @@ istediğiniz an silebilirsiniz. Sorularınız için: <a href="mailto:support.nex
 <p>Hüdhüd (&quot;the App&quot;) provides prayer times, adhan notifications, a qibla compass, Ramadan timetable, dhikr counter,
 missed-prayer (qada) tracking and gamified Alif-Ba lessons for children. No account is required.
 <strong>Kids mode contains no ads. In adult mode, Google AdMob ads are shown below the Times and Tools tabs (see below). Firebase Analytics (anonymous usage statistics) and Crashlytics (crash reports) are used as described below; no personal content is sent to us.</strong>
-Prayer times, qibla and the other tools work offline; the internet is used for ads in adult mode and for anonymous statistics/crash reports.</p>
+Prayer times, qibla and the other tools work offline; the internet is used for ads and nearby mosques in adult mode and for anonymous statistics/crash reports.</p>
 <h3>Location</h3>
 <ul>
 <li>When you tap &quot;Find my location (GPS)&quot;, the App asks only then, and only for <strong>approximate location</strong>
 (ACCESS_COARSE_LOCATION). Location is optional; you can pick a province/district or city from the list instead.</li>
-<li>Location is used only on your device to calculate prayer times and the qibla direction. The coordinate (rounded
-to 4 decimals) is stored in the App&#39;s settings on your device. <strong>It is never sent to any server, never tracked
-in the background and never shared.</strong></li>
-<li><strong>Nearby mosques (adult mode only):</strong> when you tap this button, the coordinate of the selected location is
+<li>Prayer times and the qibla direction are calculated on your device. The coordinate (rounded
+to 4 decimals) is stored in the App&#39;s settings on your device. <strong>It is never sent to NextApps servers and
+never tracked in the background.</strong> The cases where it leaves your device are listed below.</li>
+<li><strong>Nearby mosques list (adult mode only):</strong> when the Times or Mosques screen opens, the coordinate of the selected
+location, rounded to a grid of about 200 metres, is sent over an encrypted connection to Overpass API servers that
+provide OpenStreetMap data (overpass-api.de, overpass.kumi.systems). No name or account is attached; as with any
+internet request the server sees your IP address and may keep logs under its own policy. NextApps does not store this;
+results are cached only on your device.</li>
+<li><strong>Search on the map (adult mode only):</strong> when you tap the map button, the coordinate of the selected location is
 handed to the maps app on your device (or Google Maps in the browser) so it can run the search. This happens only
 when you tap; that app&#39;s privacy policy applies. The <strong>Share</strong> button likewise sends the monthly timetable as
 text only to the app you choose.</li>
