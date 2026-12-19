@@ -161,6 +161,8 @@ const page = (title, body, crumb) => `<!doctype html>
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
+// App Review kayıtları (review kayıtları: review/*.mp4) her derlemede korunur
+fs.cpSync(path.join(__dirname, 'review'), path.join(OUT, 'review'), { recursive: true });
 
 const index = [];
 const missing = [];
